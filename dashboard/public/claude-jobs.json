@@ -1,12 +1,72 @@
 {
-  "lastUpdated": "2026-12-07T03:02:14.836089+00:00",
-  "totalJobs": 111,
+  "lastUpdated": "2026-12-08T03:01:44.112435+00:00",
+  "totalJobs": 118,
   "sources": [
     "Anthropic",
     "HackerNews",
-    "RemoteOK"
+    "RemoteOK",
+    "WeWorkRemotely"
   ],
   "jobs": [
+    {
+      "id": "rok-remote-staff-integration-engineer-oura-1138685",
+      "company": "ÅURA",
+      "position": "Staff Integration Engineer",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Our mission at ÅURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using their Oura Ring and its connected app. We've helped millions of people understand and...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-integration-engineer-oura-1138685",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-staff-integration-engineer-oura-1138685",
+      "postedAt": "2026-12-07T01:00:12+00:00",
+      "tags": [
+        "Rust",
+        "AWS",
+        "Cursor",
+        "Copilot"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-senior-integration-engineer-oura-1138684",
+      "company": "ÅURA",
+      "position": "Senior Integration Engineer",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Our mission at ÅURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using their Oura Ring and its connected app. We've helped millions of people understand and...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-integration-engineer-oura-1138684",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-integration-engineer-oura-1138684",
+      "postedAt": "2026-12-07T00:40:04+00:00",
+      "tags": [
+        "Rust",
+        "AWS",
+        "Cursor",
+        "Copilot"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-billing-specialist-meltzer-hellrung-llc-1138667",
+      "company": "Meltzer Hellrung LLC",
+      "position": "Billing Specialist",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "About Meltzer Hellrung We strive to be the “new generation immigration solutions” provider with an innovative spirit to disrupt and constantly improve the immigration process for companies, employees and their families. Founded in 2014, Meltzer Hellrung leverages technology, a service-oriented...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-billing-specialist-meltzer-hellrung-llc-1138667",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-billing-specialist-meltzer-hellrung-llc-1138667",
+      "postedAt": "2026-12-06T11:40:06+00:00",
+      "tags": [
+        "Rust",
+        "AWS",
+        "Copilot"
+      ],
+      "companyIcon": ""
+    },
     {
       "id": "rok-remote-director-strategy-operations-urrly-1138628",
       "company": "Urrly",
@@ -125,23 +185,6 @@
         "Copilot",
         "Java",
         "Rails"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-senior-grc-customer-trust-engineer-lattice-1138595",
-      "company": "Lattice",
-      "position": "Senior GRC & Customer Trust Engineer",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Location Requirement: This role is open to candidates located in British Columbia or Ontario, Canada. At this time, we are only able to hire employees residing in these provinces. This is Security at Lattice As part of Lattice’s Security team, you’ll help evolve our Governance, Risk, Compliance...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-grc-customer-trust-engineer-lattice-1138595",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-grc-customer-trust-engineer-lattice-1138595",
-      "postedAt": "2026-12-05T04:20:05+00:00",
-      "tags": [
-        "Rust"
       ],
       "companyIcon": ""
     },
@@ -349,6 +392,27 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
+      "id": "wwr-elvoro-ai-creative-engineer-social-media?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "company": "Elvoro",
+      "position": "AI Creative Engineer (Social Media)",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Headquarters: Elvoro URL: https://elvoro.com/ Python AI Creative Engineer (Social Media) – Elvoro Ltd Engagement: Project-based contract with planned expansion to Full-time Location: Remote, Worldwide Compensation: To be agreed About & Mission Elvoro is a founder-led AI social media marketing and...",
+      "applyUrl": "https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "source": "WeWorkRemotely",
+      "sourceUrl": "https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "postedAt": "2026-11-18T00:12:31+00:00",
+      "tags": [
+        "React",
+        "JavaScript",
+        "Python",
+        "Claude Code",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
       "id": "anth-5484035008",
       "company": "Anthropic",
       "position": "Applied AI Architect, Beneficial Deployments (Non-Profits)",
@@ -391,6 +455,30 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
+      "id": "wwr-life360-senior-software-engineer-verticals-ai-native?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "company": "Life360",
+      "position": "Senior Software Engineer, Verticals (AI Native)",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Headquarters: Canada URL: http://www.life360.com About Life360 Life360’s mission is to keep people close to the ones they love. Our category-leading mobile app, Tile tracking devices, and Pet GPS tracker empower members to protect the people, pets, and things they care about most with a range of...",
+      "applyUrl": "https://weworkremotely.com/remote-jobs/life360-senior-software-engineer-verticals-ai-native?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "sourceUrl": "https://weworkremotely.com/remote-jobs/life360-senior-software-engineer-verticals-ai-native?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "postedAt": "2026-11-14T17:00:42+00:00",
+      "tags": [
+        "Rust",
+        "Go",
+        "AWS",
+        "Claude Code",
+        "Cursor",
+        "Copilot",
+        "Swift",
+        "Kotlin"
+      ],
+      "companyIcon": ""
+    },
+    {
       "id": "anth-5469291008",
       "company": "Anthropic",
       "position": "Engineering Manager, Billing Platform",
@@ -411,6 +499,64 @@
         "Anthropic"
       ],
       "companyIcon": "https://www.anthropic.com/favicon.ico"
+    },
+    {
+      "id": "wwr-crazy-maple-studio-ai-assisted-story-writer-1099-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "company": "Crazy Maple Studio",
+      "position": "AI-Assisted Story Writer (1099 Contract)",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Headquarters: Culver City, California, United States URL: https://jobs.workable.com/company/kZSiaRVHB45MDzQ7znFJSV/jobs-at-crazy-maple-studio Crazy Maple Studio is a fast-growing company based in the Bay Area and Los Angeles, focusing on mobile gaming, reading, and streaming. We are proud to have a...",
+      "applyUrl": "https://weworkremotely.com/remote-jobs/crazy-maple-studio-ai-assisted-story-writer-1099-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "sourceUrl": "https://weworkremotely.com/remote-jobs/crazy-maple-studio-ai-assisted-story-writer-1099-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "postedAt": "2026-11-13T15:58:18+00:00",
+      "tags": [
+        "Rust",
+        "AWS"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "wwr-sezzle-data-engineer-ii-credit-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "company": "Sezzle",
+      "position": "Data Engineer II, Credit Reporting",
+      "location": "Remote",
+      "remote": true,
+      "salary": "$2,800 - $4,500",
+      "description": "Headquarters: Turkey URL: https://sezzle.com The salary range for this role is $2,800 - $4,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with...",
+      "applyUrl": "https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "sourceUrl": "https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "postedAt": "2026-11-11T17:01:13+00:00",
+      "tags": [
+        "Python",
+        "Rust",
+        "PostgreSQL",
+        "AWS"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "wwr-sezzle-senior-data-engineer-credit-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "company": "Sezzle",
+      "position": "Senior Data Engineer, Credit Reporting",
+      "location": "Remote",
+      "remote": true,
+      "salary": "$4,500 - $6,000",
+      "description": "Headquarters: Turkey URL: https://sezzle.com The salary range for this role is $4,500 - $6,000 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with...",
+      "applyUrl": "https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "sourceUrl": "https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "postedAt": "2026-11-11T17:01:11+00:00",
+      "tags": [
+        "Python",
+        "Rust",
+        "PostgreSQL",
+        "AWS"
+      ],
+      "companyIcon": ""
     },
     {
       "id": "anth-5473198008",
@@ -541,8 +687,8 @@
       "id": "anth-5455618008",
       "company": "Anthropic",
       "position": "Applied AI Architect, Public Sector (State & Local Government)",
-      "location": "New York City, NY; San Francisco, CA; Washington, DC",
-      "remote": false,
+      "location": "Boston, MA; New York City, NY; Remote-Friendly (Travel Required), United States;",
+      "remote": true,
       "salary": "",
       "description": "As an Applied AI team member at Anthropic, you will be a Pre-Sales architect focused on becoming a trusted technical advisor helping state and local government agencies understand the value of Claude and paint the vision on how they can successfully integrate and deploy Claude into their technology...",
       "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5455618008",
@@ -772,7 +918,7 @@
       "id": "anth-5455627008",
       "company": "Anthropic",
       "position": "Applied AI Architect, Public Sector (Federal Civilan)",
-      "location": "Washington, DC",
+      "location": "New York City, NY; San Francisco, CA; Washington, DC",
       "remote": false,
       "salary": "",
       "description": "As an Applied AI team member at Anthropic, you will be a Pre-Sales architect focused on becoming a trusted technical advisor helping federal civilian government agencies understand the value of Claude and paint the vision on how they can successfully integrate and deploy Claude into their...",
@@ -793,8 +939,8 @@
       "id": "anth-5460211008",
       "company": "Anthropic",
       "position": "Applied AI Architect, Public Sector (GovTech)",
-      "location": "Washington, DC",
-      "remote": false,
+      "location": "Boston, MA; New York City, NY; Remote-Friendly, United States; San Francisco, CA",
+      "remote": true,
       "salary": "",
       "description": "As an Applied AI team member at Anthropic, you will be a Pre-Sales architect focused on becoming a trusted technical advisor helping systems integrators, startups, and other GovTech companies understand the value of Claude and paint the vision on how they can successfully integrate and deploy...",
       "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5460211008",
