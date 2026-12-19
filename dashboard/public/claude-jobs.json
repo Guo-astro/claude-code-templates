@@ -1,13 +1,70 @@
 {
-  "lastUpdated": "2026-12-18T03:02:04.987829+00:00",
-  "totalJobs": 112,
+  "lastUpdated": "2026-12-19T03:02:07.886270+00:00",
+  "totalJobs": 74,
   "sources": [
     "Anthropic",
-    "HackerNews",
     "RemoteOK",
     "WeWorkRemotely"
   ],
   "jobs": [
+    {
+      "id": "rok-remote-senior-manager-of-nbx-decisioning-strategy-bounteous-1139124",
+      "company": "Bounteous",
+      "position": "Senior Manager of NBX Decisioning Strategy",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With more than 5,000 team members worldwide,...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-manager-of-nbx-decisioning-strategy-bounteous-1139124",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-manager-of-nbx-decisioning-strategy-bounteous-1139124",
+      "postedAt": "2026-12-18T01:40:07+00:00",
+      "tags": [
+        "Copilot"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-it-procurement-specialist-xsolla-1139122",
+      "company": "Xsolla",
+      "position": "IT Procurement Specialist",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-it-procurement-specialist-xsolla-1139122",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-it-procurement-specialist-xsolla-1139122",
+      "postedAt": "2026-12-18T01:00:16+00:00",
+      "tags": [],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-staff-software-engineer-full-stack-nvidia-1139093",
+      "company": "NVIDIA",
+      "position": "Staff Software Engineer, Full Stack",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-full-stack-nvidia-1139093",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-staff-software-engineer-full-stack-nvidia-1139093",
+      "postedAt": "2026-12-17T09:00:08+00:00",
+      "tags": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Python",
+        "AWS",
+        "GCP",
+        "Azure",
+        "Docker",
+        "Kubernetes",
+        "Rails"
+      ],
+      "companyIcon": ""
+    },
     {
       "id": "rok-remote-territory-account-executive-indianapolis-ohio-valley-saviynt-1139066",
       "company": "Saviynt",
@@ -83,64 +140,6 @@
       "companyIcon": ""
     },
     {
-      "id": "rok-remote-staff-backend-engineer-sf-extensibility-and-ecosystem-gitlab-1138909",
-      "company": "GitLab",
-      "position": "Staff Backend Engineer, SF Extensibility and Ecosystem",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-sf-extensibility-and-ecosystem-gitlab-1138909",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-staff-backend-engineer-sf-extensibility-and-ecosystem-gitlab-1138909",
-      "postedAt": "2026-12-14T00:00:09+00:00",
-      "tags": [
-        "Python",
-        "Rust",
-        "Go",
-        "PostgreSQL",
-        "Claude Code",
-        "Ruby",
-        "Rails",
-        "Vue.js",
-        "GraphQL"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-sr-revenue-management-services-advisor-model-n-1138889",
-      "company": "Model N",
-      "position": "Sr. Revenue Management Services Advisor",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Build What Matters At Model N At Model N, we help life sciences companies solve complex revenue challenges so they can operate smarter and bring important innovations to market faster. We are looking for people who like practical problem solving, cross-functional work, and seeing the impact of what...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-sr-revenue-management-services-advisor-model-n-1138889",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-sr-revenue-management-services-advisor-model-n-1138889",
-      "postedAt": "2026-12-12T01:00:08+00:00",
-      "tags": [
-        "Rust",
-        "Copilot"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-advertising-content-intern-benzinga-1138882",
-      "company": "Benzinga",
-      "position": "Advertising Content Intern",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Overview The Advertising Content Intern will support the day-to-day execution and optimization of Benzinga's advertising content portfolio, partner landing pages, editorial syndication and performance reporting. This role will work closely with the Managing Editor of Advertising Content to develop...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-advertising-content-intern-benzinga-1138882",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-advertising-content-intern-benzinga-1138882",
-      "postedAt": "2026-12-11T20:20:07+00:00",
-      "tags": [],
-      "companyIcon": ""
-    },
-    {
       "id": "anth-5508496008",
       "company": "Anthropic",
       "position": "Data Center Mechanical Engineer",
@@ -183,49 +182,6 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
-      "id": "hn-50843259",
-      "company": "ALBERT",
-      "position": "Software Engineer",
-      "location": "REMOTE, ALMOST ANYWHERE",
-      "remote": true,
-      "salary": "$750k",
-      "description": "We hire like a barbell: exceptional builders at the top, exceptional builders at the start, nothing in the middle. NEW GRADS (0 to 2 years out): We care that you’ve already shipped something with an LLM in it that real people used, and you can show us the link. You haven’t learned to hedge or wait...",
-      "applyUrl": "https://news.ycombinator.com/item?id=50843259",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50843259",
-      "postedAt": "2026-12-10T19:45:43+00:00",
-      "tags": [
-        "React",
-        "Python",
-        "PostgreSQL",
-        "React Native"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "hn-50838670",
-      "company": "Alternative Funding Group (AFG)",
-      "position": "AI Engineer",
-      "location": "REMOTE considered for exceptional candidates with 4+ hours of US Eastern overlap",
-      "remote": true,
-      "salary": "",
-      "description": "Alternative Funding Group (AFG) | Applied AI Engineer | Fort Lauderdale, FL (hybrid or onsite preferred) | REMOTE considered for exceptional candidates with 4+ hours of US Eastern overlap | Full-time | $120k-$160k base (US) plus milestone bonuses | AFG is a merchant cash advance lender, and we want...",
-      "applyUrl": "https://news.ycombinator.com/item?id=50838670",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50838670",
-      "postedAt": "2026-12-10T14:28:05+00:00",
-      "tags": [
-        "Python",
-        "Rust",
-        "Supabase",
-        "AWS",
-        "Claude Code",
-        "Cursor",
-        "Rails"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "anth-5506988008",
       "company": "Anthropic",
       "position": "Applied AI Engineering Manager, Beneficial Deployments,  Life Sciences (AI in Molecular Design)",
@@ -244,28 +200,6 @@
         "Anthropic"
       ],
       "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
-      "id": "hn-50824515",
-      "company": "Hi James,",
-      "position": "Software Engineer",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "I came across your Hacker News post and was particularly interested in your vision of finding an engineer who can take ownership of a product from end to end. I’m Youssef, a Software Engineer currently working at CalibtOS, a German software development and consulting company. My experience spans...",
-      "applyUrl": "https://news.ycombinator.com/item?id=50824515",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50824515",
-      "postedAt": "2026-12-09T16:18:55+00:00",
-      "tags": [
-        "React",
-        "TypeScript",
-        "Node.js",
-        "PostgreSQL",
-        "Claude Code",
-        "Cursor"
-      ],
-      "companyIcon": ""
     },
     {
       "id": "anth-5505956008",
@@ -289,31 +223,6 @@
         "Anthropic"
       ],
       "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
-      "id": "hn-50818380",
-      "company": "TalentGro Global",
-      "position": "Senior Full Stack Developer",
-      "location": "Zirakpur, India",
-      "remote": false,
-      "salary": "",
-      "description": "HOW TO APPLY: Email your resume + proposal to contact@talentgroglobal.com Subject: Senior Full Stack Developer - Your Name. In the proposal: who you are, what you have built, your GitHub link and portfolio. TalentGro Global is an edtech company. We help schools, colleges and universities map each...",
-      "applyUrl": "https://news.ycombinator.com/item?id=50818380",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50818380",
-      "postedAt": "2026-12-09T04:24:25+00:00",
-      "tags": [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "Node.js",
-        "PostgreSQL",
-        "AWS",
-        "Docker",
-        "Claude Code",
-        "Redis"
-      ],
-      "companyIcon": ""
     },
     {
       "id": "anth-5505465008",
@@ -361,44 +270,6 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
-      "id": "hn-50807781",
-      "company": "Serendy",
-      "position": "Senior Mobile Engineer",
-      "location": "Part-time freelance from Jan 2027, more permanent from July 2027 with stock opti",
-      "remote": true,
-      "salary": "",
-      "description": "New consumer app, built to become a daily habit: beta from 1 March 2027 in France, Switzerland and Belgium; launch there end of August 2027, rest of Europe and the US mid-November 2027. Self-funded until a funding round in 2027. The founder builds most of it with Claude Code; you review it in...",
-      "applyUrl": "https://news.ycombinator.com/item?id=50807781",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50807781",
-      "postedAt": "2026-12-08T13:12:30+00:00",
-      "tags": [
-        "React",
-        "PostgreSQL",
-        "Supabase",
-        "Claude Code",
-        "React Native"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "hn-50791313",
-      "company": "Straitly",
-      "position": "Software Engineer",
-      "location": "REMOTE (US/Canada)",
-      "remote": true,
-      "salary": "",
-      "description": "We run one API that gives developers access to many AI models at lower prices. We're doing paid market research and building a group of freelancers we can send studies to. The work: try a signup flow, make a few API calls, and tell us what's good and what's bad. You'll join a group chat with other...",
-      "applyUrl": "https://news.ycombinator.com/item?id=50791313",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50791313",
-      "postedAt": "2026-12-07T05:01:41+00:00",
-      "tags": [
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "anth-5502425008",
       "company": "Anthropic",
       "position": "Product Marketing Manager, Integrations and Partners for Claude Apps",
@@ -417,25 +288,6 @@
         "Anthropic"
       ],
       "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
-      "id": "hn-50766939",
-      "company": "Braid Technologies",
-      "position": "DevOps Engineer",
-      "location": "REMOTE (US only)",
-      "remote": true,
-      "salary": "$110k–$135k",
-      "description": "Braid makes banks \"developer friendly.\" Partner banks and fintechs use our platform to move money over ACH, wire, FedNow and card networks, so uptime, security and auditability matter every day. We're hiring a DevOps Engineer to own our AWS infrastructure as code (CloudFormation). You'd also own...",
-      "applyUrl": "https://news.ycombinator.com/item?id=50766939",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50766939",
-      "postedAt": "2026-12-04T21:12:45+00:00",
-      "tags": [
-        "Python",
-        "AWS",
-        "Claude Code"
-      ],
-      "companyIcon": ""
     },
     {
       "id": "anth-5501749008",
@@ -460,44 +312,6 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
-      "id": "hn-50745427",
-      "company": "WorldReplica",
-      "position": "Senior Platform Engineer",
-      "location": "Zurich, Switzerland",
-      "remote": false,
-      "salary": "",
-      "description": "We're an AI-first company in Zurich building an always-on AI strategy companion for boards and executives. It keeps a digital twin of their company connected to what's happening in geopolitics, regulation and markets, with AI agents working in the background, so they can make better strategic...",
-      "applyUrl": "https://news.ycombinator.com/item?id=50745427",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50745427",
-      "postedAt": "2026-12-03T13:36:15+00:00",
-      "tags": [
-        "Python",
-        "AWS",
-        "Claude Code",
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "hn-50740373",
-      "company": "*No longer accepting new applications*",
-      "position": "AI Engineer",
-      "location": "On-site",
-      "remote": false,
-      "salary": "$120k–$190k",
-      "description": "Via Agentic | AI Engineer (Forward Deployed) | Los Angeles, CA | Hybrid, client sites | Full-time or contract | $120k–$190k + health, 401(k) | https://via-agentic.io We're a small AI consultancy building agents and automations, currently focused on the real estate segment. You'd be one of our first...",
-      "applyUrl": "https://news.ycombinator.com/item?id=50740373",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50740373",
-      "postedAt": "2026-12-03T03:31:04+00:00",
-      "tags": [
-        "TypeScript",
-        "Python"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "anth-5498624008",
       "company": "Anthropic",
       "position": "AI Outcomes Manager, Life Sciences",
@@ -518,86 +332,27 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
-      "id": "hn-50734973",
-      "company": "Scorecard",
-      "position": "Software Engineer",
-      "location": "San Francisco",
-      "remote": false,
-      "salary": "$175K–$250K",
-      "description": "Scorecard builds simulation environments and reward models that AI labs and enterprises use to train and evaluate their agents. It's the same discipline that made self-driving cars work, applied to LLM agents. We're a small team with 7-figure revenue and enterprise customers, backed by Kindred...",
-      "applyUrl": "https://news.ycombinator.com/item?id=50734973",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50734973",
-      "postedAt": "2026-12-02T19:55:31+00:00",
-      "tags": [
-        "TypeScript",
-        "Rust",
-        "Node.js",
-        "Claude Code"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "hn-50723260",
-      "company": "Leny",
-      "position": "Senior Full-Stack Engineer",
-      "location": "Fort Lauderdale, FL",
-      "remote": false,
-      "salary": "",
-      "description": "Leny is an AI-native commercial real estate lender. We lend $1M to $20M on commercial property, initially focused on Florida, and give borrowers a yes or no within 48 hours. Our own system reads every deal, and more than $50M has funded through it. The team behind Leny has funded more than $250M of...",
-      "applyUrl": "https://news.ycombinator.com/item?id=50723260",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50723260",
-      "postedAt": "2026-12-02T00:27:15+00:00",
-      "tags": [
-        "React",
-        "TypeScript",
-        "PostgreSQL",
-        "Supabase"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "hn-50718897",
-      "company": "Distru (  )",
-      "position": "Product Engineer",
-      "location": "REMOTE (Americas & Europe)",
+      "id": "wwr-postscript-senior-fullstack-engineer-customer-context?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "company": "Postscript",
+      "position": "Senior Fullstack Engineer, Customer Context",
+      "location": "Remote",
       "remote": true,
       "salary": "",
-      "description": "We are investing in our internal AI transformation with premium accounts for Claude, ChatGPT, and Cursor/Grok. We encourage people to go to AI conferences + use budget to experiment with AI. We're an intrinsically motivated team that works without ego, is constantly learning, and genuinely cares...",
-      "applyUrl": "https://news.ycombinator.com/item?id=50718897",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50718897",
-      "postedAt": "2026-12-01T18:26:28+00:00",
+      "description": "Headquarters: Remote Postscript is the AI messaging platform trusted by 20,000+ Shopify brands — including Brooklinen, Ruggable, True Classic, and Dr. Squatch. With a mission to make SMS your number one revenue driving channel, we built the best-in-class SMS marketing platform and launched...",
+      "applyUrl": "https://weworkremotely.com/remote-jobs/postscript-senior-fullstack-engineer-customer-context?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "sourceUrl": "https://weworkremotely.com/remote-jobs/postscript-senior-fullstack-engineer-customer-context?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "postedAt": "2026-11-20T06:01:27+00:00",
       "tags": [
         "React",
         "TypeScript",
         "Python",
-        "Go",
-        "PostgreSQL",
-        "Cursor",
-        "React Native",
-        "GraphQL"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "hn-50717006",
-      "company": "Provectus",
-      "position": "Senior Forward Deployed AI Architect",
-      "location": "New York, NY; open to NYC metro, NJ, CT, Philadelphia area",
-      "remote": false,
-      "salary": "$180k-$250k",
-      "description": "Provectus is an AI/ML consultancy (founded 2010) that builds production AI systems for banks, insurers, and health systems. We're a Preferred Partner in Anthropic's Claude Partner Network and an AWS Premier Tier Services Partner. You embed with the client's team, learn how the work is actually...",
-      "applyUrl": "https://news.ycombinator.com/item?id=50717006",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50717006",
-      "postedAt": "2026-12-01T16:25:56+00:00",
-      "tags": [
-        "TypeScript",
-        "Python",
+        "Rust",
         "AWS",
-        "Claude Code"
+        "Kubernetes",
+        "Claude Code",
+        "Cursor",
+        "Copilot"
       ],
       "companyIcon": ""
     },
@@ -663,29 +418,6 @@
         "Anthropic"
       ],
       "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
-      "id": "wwr-g-p-software-engineer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "company": "G-P",
-      "position": "Software Engineer II",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Headquarters: India URL: https://www.g-p.com About Us Our leading SaaS-based Global Employment Platform™ enables clients to expand into over 180 countries quickly and efficiently, without the complexities of establishing local entities. At G-P, we’re dedicated to breaking down barriers to global...",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "postedAt": "2026-11-18T11:31:09+00:00",
-      "tags": [
-        "React",
-        "TypeScript",
-        "Python",
-        "Node.js",
-        "AWS",
-        "Copilot",
-        "Rails"
-      ],
-      "companyIcon": ""
     },
     {
       "id": "anth-5483945008",
@@ -775,48 +507,6 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
-      "id": "hn-50373706",
-      "company": "ALBERT",
-      "position": "Software Engineer",
-      "location": "REMOTE, ALMOST ANYWHERE",
-      "remote": true,
-      "salary": "$750k",
-      "description": "Consumer fintech, 20M+ users, profitable 4+ years, 3.6-year average tenure. People stay because the work is good and the people are sharp. We hire like a barbell: exceptional builders at the top, exceptional builders at the start, nothing in the middle. NEW GRADS (0 to 2 years out): We don’t care...",
-      "applyUrl": "https://news.ycombinator.com/item?id=50373706",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50373706",
-      "postedAt": "2026-11-05T01:06:23+00:00",
-      "tags": [
-        "React",
-        "Python",
-        "PostgreSQL",
-        "React Native"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "hn-50365279",
-      "company": "Search Atlas",
-      "position": "Senior Full-Stack Engineer",
-      "location": "REMOTE (anywhere, EST hours)",
-      "remote": true,
-      "salary": "",
-      "description": "We're ~160 people building an AI marketing platform. Our main product, OTTO, runs a site's SEO on its own: it reads live search data and ships the technical and on-page fixes itself. Customers include Autotrader, Hyundai, P&G and Vendasta. Pods are 1 PM and 2-4 engineers. You own your pod's roadmap...",
-      "applyUrl": "https://news.ycombinator.com/item?id=50365279",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50365279",
-      "postedAt": "2026-11-04T13:31:28+00:00",
-      "tags": [
-        "React",
-        "Next.js",
-        "Python",
-        "Go",
-        "Claude Code",
-        "Django"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "anth-5424312008",
       "company": "Anthropic",
       "position": "Head of ASEAN, Applied AI",
@@ -877,195 +567,6 @@
         "Anthropic"
       ],
       "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
-      "id": "hn-50349129",
-      "company": "Opsfleet",
-      "position": "AI Engineer",
-      "location": "REMOTE (EEA)",
-      "remote": true,
-      "salary": "",
-      "description": "Fully remote cloud & AI services company (founded 2015, 70+ engineers, AWS Premier, Google Cloud & Snowflake Partner) with a growing GenAI practice and several active client projects. You'll build production LLM agents for clients: multi-agent systems, tool use and RAG, in Python, on AWS Bedrock...",
-      "applyUrl": "https://news.ycombinator.com/item?id=50349129",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50349129",
-      "postedAt": "2026-11-03T07:31:55+00:00",
-      "tags": [
-        "Python",
-        "AWS",
-        "GCP"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "hn-50345025",
-      "company": "Railway",
-      "position": "Senior Product Engineer",
-      "location": "REMOTE (Worldwide)",
-      "remote": true,
-      "salary": "",
-      "description": "Do you feel scared and alone when opening the AWS console? Do you wish you could just tell Claude to manage your infra, and it would just work? Do you dream of a future where software is abundant and developers and normies alike are free to build their wildest dreams? We're Railway, and we think...",
-      "applyUrl": "https://news.ycombinator.com/item?id=50345025",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50345025",
-      "postedAt": "2026-11-02T22:37:25+00:00",
-      "tags": [
-        "AWS"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "hn-50344555",
-      "company": "Location: Huntington Beach, CA, USA Remote: Yes Willing to relocate: No Technolo",
-      "position": "Software Engineer",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Fractional CTO and contract work: web apps that do real work (booking, ordering, portals, quoting), modernizing older systems, and shipping faster with AI coding tools without losing quality. Twelve working examples you can click through: https://aiwebcenter.com/work/examples/",
-      "applyUrl": "https://news.ycombinator.com/item?id=50344555",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50344555",
-      "postedAt": "2026-11-02T22:06:30+00:00",
-      "tags": [
-        "React",
-        "TypeScript",
-        "PostgreSQL",
-        "Claude Code"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "hn-50341328",
-      "company": "Fredrin",
-      "position": "Software Engineer",
-      "location": "REMOTE (US)",
-      "remote": true,
-      "salary": "$130k",
-      "description": "Fredrin is the multiplayer software factory: one app where a team and its AI Workers build software together, and Workers running Claude Code or Codex, on the subscription you already pay for, plan, build, test and merge the work. We build Fredrin with Fredrin: over 1,500 PRs merged last month....",
-      "applyUrl": "https://news.ycombinator.com/item?id=50341328",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50341328",
-      "postedAt": "2026-11-02T18:30:35+00:00",
-      "tags": [
-        "Claude Code"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "hn-50340600",
-      "company": "Distru (  )",
-      "position": "Product Engineer",
-      "location": "REMOTE (Americas & Europe)",
-      "remote": true,
-      "salary": "",
-      "description": "We're profitable, stable, and growing. No runway anxiety, and we're reinvesting deeply into our AI transformation. We are building our product into an AI first ERP with a headless suite, MCP, unified data layer, and agents built for commerce. AI is at an inflection point for enterprise use cases...",
-      "applyUrl": "https://news.ycombinator.com/item?id=50340600",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50340600",
-      "postedAt": "2026-11-02T17:46:45+00:00",
-      "tags": [
-        "React",
-        "TypeScript",
-        "Python",
-        "Go",
-        "PostgreSQL",
-        "Cursor",
-        "React Native",
-        "GraphQL"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "hn-50340134",
-      "company": "Stratirus (a Tennetech company)",
-      "position": "AI Developer",
-      "location": "REMOTE (US only, Central Time hours)",
-      "remote": true,
-      "salary": "$65k",
-      "description": "Our optional take-home is a broken Ubuntu server: a service that won't stay up, a nightly report that hasn't gone out in days, and a disk that keeps filling. Fix it, write a script that heals a fresh box, and build a small read-only MCP tool so an AI agent can check on it. 60 to 90 minutes, unpaid,...",
-      "applyUrl": "https://news.ycombinator.com/item?id=50340134",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50340134",
-      "postedAt": "2026-11-02T17:19:04+00:00",
-      "tags": [
-        "Docker",
-        "Claude Code",
-        "Copilot"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "hn-50339551",
-      "company": "Juro",
-      "position": "AI Engineer",
-      "location": "REMOTE (UK)",
-      "remote": true,
-      "salary": "",
-      "description": "Juro is an AI contract automation platform used by in-house legal and business teams. Our Agentic team builds Operator, the agent that works across contracts inside Juro: it answers questions and takes action on legal data. You'd build the tools that let it act across the product, own parts of the...",
-      "applyUrl": "https://news.ycombinator.com/item?id=50339551",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50339551",
-      "postedAt": "2026-11-02T16:43:55+00:00",
-      "tags": [
-        "React",
-        "TypeScript",
-        "Node.js",
-        "AWS",
-        "Claude Code",
-        "Cursor",
-        "MongoDB"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "hn-50339269",
-      "company": "myDataValue",
-      "position": "Product Engineer",
-      "location": "London (Canary Wharf)",
-      "remote": false,
-      "salary": "",
-      "description": "We build AI agents that run revenue for short-term rental and hotel operators on Booking.com and Airbnb: live prices, promotions and visibility on real portfolios, plus an MCP connector so customers work their accounts from Claude and ChatGPT. Our engineers no longer type most of the code. Claude...",
-      "applyUrl": "https://news.ycombinator.com/item?id=50339269",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50339269",
-      "postedAt": "2026-11-02T16:28:01+00:00",
-      "tags": [
-        "Claude Code"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "hn-50338822",
-      "company": "United Risk",
-      "position": "AI Engineer",
-      "location": "New York, NY",
-      "remote": false,
-      "salary": "$100K–$120K",
-      "description": "United Risk is a global property and casualty insurance underwriting and distribution platform, with practices from surety to aviation to fine art. Our in-house AI team builds the tools that make specialist underwriters quicker and smarter: submission ingestion, underwriting workbenches, risk...",
-      "applyUrl": "https://news.ycombinator.com/item?id=50338822",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50338822",
-      "postedAt": "2026-11-02T16:06:11+00:00",
-      "tags": [
-        "Python",
-        "Azure"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "hn-50338809",
-      "company": "UPDATE",
-      "position": "Software Engineer",
-      "location": "Remote",
-      "remote": true,
-      "salary": "$60K–$100K",
-      "description": "Bridge AI Consulting | AI Consultant, Junior AI Consultant | REMOTE (US) | Full-time | $60K–$100K base + upside for new business, equity possible | Visa sponsorship possible We're a small, bootstrapped, profitable AI consulting firm. We embed with small and mid-size businesses (wealth management,...",
-      "applyUrl": "https://news.ycombinator.com/item?id=50338809",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50338809",
-      "postedAt": "2026-11-02T16:05:23+00:00",
-      "tags": [],
-      "companyIcon": ""
     },
     {
       "id": "anth-5465639008",
@@ -1235,56 +736,6 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
-      "id": "hn-50104234",
-      "company": "Treat Health",
-      "position": "Software Engineer",
-      "location": "Helsinki, Finland (Remote)",
-      "remote": true,
-      "salary": "",
-      "description": "Treat Health is building healthcare where the right care takes minutes, not days. You describe your concern in your own words, our smart intake asks the follow-up questions a doctor would ask, and a licensed doctor reviews the whole picture and decides on the care. Prescriptions and records go...",
-      "applyUrl": "https://news.ycombinator.com/item?id=50104234",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50104234",
-      "postedAt": "2026-10-15T14:30:58+00:00",
-      "tags": [
-        "React",
-        "TypeScript",
-        "Rust",
-        "Go",
-        "GCP",
-        "Swift",
-        "Kotlin",
-        "Tailwind"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "hn-50025234",
-      "company": "Location: Bangalore, India (IST, UTC+5:30)",
-      "position": "Software Engineer",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Remote: Yes Willing to relocate: No Technologies: React Native, React, Next.js, TypeScript, JavaScript, Astro, Expo, Redux Toolkit, Zustand, React Query, Node.js, Express, MongoDB, Firebase, Jest, React Testing Library, GitHub Actions, Fastlane, AWS, Gemini API, Azure OpenAI, Claude Code, Cursor...",
-      "applyUrl": "https://news.ycombinator.com/item?id=50025234",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50025234",
-      "postedAt": "2026-10-09T19:05:22+00:00",
-      "tags": [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "JavaScript",
-        "Node.js",
-        "Firebase",
-        "AWS",
-        "Azure",
-        "Claude Code",
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "anth-5446776008",
       "company": "Anthropic",
       "position": "Product Designer, Growth",
@@ -1303,27 +754,6 @@
         "Anthropic"
       ],
       "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
-      "id": "hn-49991656",
-      "company": "Flowstate",
-      "position": "Software Engineer",
-      "location": "On-site",
-      "remote": false,
-      "salary": "",
-      "description": "Flowstate ( https://www.flowstate.inc ) is building infrastructure for the emerging human + AI workforce. Companies are rapidly adopting Claude, ChatGPT, Cursor, Copilot and internal agents, but most still have very little idea what that AI is actually doing, what it costs, what work it contributes...",
-      "applyUrl": "https://news.ycombinator.com/item?id=49991656",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=49991656",
-      "postedAt": "2026-10-07T12:11:44+00:00",
-      "tags": [
-        "React",
-        "TypeScript",
-        "PostgreSQL",
-        "Cursor",
-        "Copilot"
-      ],
-      "companyIcon": ""
     },
     {
       "id": "anth-5445410008",
@@ -1347,210 +777,6 @@
         "Anthropic"
       ],
       "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
-      "id": "hn-49964448",
-      "company": "ALBERT",
-      "position": "Software Engineer",
-      "location": "REMOTE ALMOST ANYWHERE IN THE WORLD",
-      "remote": true,
-      "salary": "$750k",
-      "description": "We're a consumer fintech with 20M+ users who trust us to budget, save, invest, and bank in one place. Profitable for 4+ years. And as of today, our average employee tenure is 3.6 years, a number you almost never see in startup tech, and one we're quietly proud of. People stay because the work is...",
-      "applyUrl": "https://news.ycombinator.com/item?id=49964448",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=49964448",
-      "postedAt": "2026-10-05T13:15:08+00:00",
-      "tags": [
-        "React",
-        "Python",
-        "Rust",
-        "PostgreSQL",
-        "React Native"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "hn-49962075",
-      "company": "Revieve Oy",
-      "position": "Senior Product Engineer",
-      "location": "REMOTE [Europe / (GMT+2)]",
-      "remote": true,
-      "salary": "",
-      "description": "Revieve (Helsinki, with a US office and a team in Asia) builds AI, AR and computer-vision personalization for beauty brands and retailers: skin analysis, virtual try-on and product recommendations. We work with 120+ brands and retailers in 40+ countries, and our product reaches millions of end...",
-      "applyUrl": "https://news.ycombinator.com/item?id=49962075",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=49962075",
-      "postedAt": "2026-10-05T08:17:54+00:00",
-      "tags": [
-        "React",
-        "TypeScript",
-        "Claude Code"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "hn-49961551",
-      "company": "AssumeAI",
-      "position": "Senior AI Engineer",
-      "location": "REMOTE (UK)",
-      "remote": true,
-      "salary": "",
-      "description": "We are a fast-growing AI startup. We help SMEs find where AI will produce a measurable return, then build the systems that deliver it: AI agents, Claude skills and production-grade business software, up to full business and enterprise systems. Stack: Claude Code, Vercel, Supabase. A good fit for...",
-      "applyUrl": "https://news.ycombinator.com/item?id=49961551",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=49961551",
-      "postedAt": "2026-10-05T07:01:46+00:00",
-      "tags": [
-        "Python",
-        "Supabase",
-        "Claude Code"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "hn-49946276",
-      "company": "Mattermost",
-      "position": "Senior Full Stack Engineer",
-      "location": "Remote (US and Canada)",
-      "remote": true,
-      "salary": "$142,723 - $172,723",
-      "description": "Mattermost ( https://mattermost.com ) is an open-core collaboration and workflow automation platform for air-gapped, on-prem and private clouds. Our customers are in defense, intelligence, security and critical infrastructure, including the USAF and NASA. Y Combinator led our Series B, their...",
-      "applyUrl": "https://news.ycombinator.com/item?id=49946276",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=49946276",
-      "postedAt": "2026-10-03T17:52:07+00:00",
-      "tags": [
-        "React",
-        "TypeScript",
-        "Go",
-        "PostgreSQL",
-        "Claude Code",
-        "Cursor",
-        "Redis"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "hn-49939260",
-      "company": "Privy.pro",
-      "position": "Software Engineer",
-      "location": "REMOTE (Americas: US or LatAm)",
-      "remote": true,
-      "salary": "$3,500-$5,000",
-      "description": "Privy.pro is an established software platform for residential real estate investors and agents, with a paying user base and seven-figure recurring revenue. Our intelligence is live: we track investor activity and market changes as they happen, and our patented algorithms turn that into personalized...",
-      "applyUrl": "https://news.ycombinator.com/item?id=49939260",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=49939260",
-      "postedAt": "2026-10-02T22:11:43+00:00",
-      "tags": [
-        "Claude Code"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "hn-49931746",
-      "company": "Search Atlas",
-      "position": "Product Engineer",
-      "location": "REMOTE (anywhere, EST hours)",
-      "remote": true,
-      "salary": "",
-      "description": "We're ~160 people, fully remote, building an AI marketing platform. Our main product is OTTO, which runs a site's SEO on its own - it reads live search data and pushes the technical and on-page fixes itself, nobody queues them up. Around that we've got ad automation for Google and Meta, GBP...",
-      "applyUrl": "https://news.ycombinator.com/item?id=49931746",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=49931746",
-      "postedAt": "2026-10-02T10:00:32+00:00",
-      "tags": [
-        "React",
-        "Python",
-        "Go",
-        "PostgreSQL",
-        "Claude Code",
-        "Cursor",
-        "Django"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "hn-49929798",
-      "company": "Tahoma AI",
-      "position": "Software Engineer",
-      "location": "REMOTE (US)",
-      "remote": true,
-      "salary": "",
-      "description": "Tahoma builds AI agents that automate healthcare Revenue Cycle Management (RCM): eligibility, claim status, claim submission, denials, and payment posting. We're live in production with paying enterprise customers. Our agents operate payer portals behind MFA, green-screen terminals over SSH, and...",
-      "applyUrl": "https://news.ycombinator.com/item?id=49929798",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=49929798",
-      "postedAt": "2026-10-02T04:18:30+00:00",
-      "tags": [
-        "TypeScript",
-        "Node.js",
-        "PostgreSQL",
-        "AWS",
-        "Azure"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "hn-49927917",
-      "company": "Workday",
-      "position": "Software Engineer",
-      "location": "AI Creative Technologist",
-      "remote": false,
-      "salary": "",
-      "description": "Workday's in-house creative team already uses AI every day. We built our own agent platform (Creative AI Studio) and now need a hands-on technologist to keep it running well and build what comes next. Half the work is building: new role-specific agents, plus integrations and automations over APIs...",
-      "applyUrl": "https://news.ycombinator.com/item?id=49927917",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=49927917",
-      "postedAt": "2026-10-01T22:42:18+00:00",
-      "tags": [
-        "Claude Code",
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "hn-49925202",
-      "company": "VOYGR (YC W26)",
-      "position": "Product Engineer",
-      "location": "San Francisco",
-      "remote": false,
-      "salary": "$150K-$200K",
-      "description": "I'm Yarik, cofounder and CTO. Before this I spent 20 years in tech with 10+ years running infra, ML and search teams at Google, Meta and Apple. We love maps and build location/businesses APIs for AI apps and agents. If ChatGPT tells you a restaurant is open and it actually closed in March, that's...",
-      "applyUrl": "https://news.ycombinator.com/item?id=49925202",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=49925202",
-      "postedAt": "2026-10-01T18:21:27+00:00",
-      "tags": [
-        "Python",
-        "PostgreSQL",
-        "AWS",
-        "Claude Code",
-        "Cursor",
-        "Redis"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "hn-49923163",
-      "company": "JustPark",
-      "position": "Senior Software Engineer",
-      "location": "Hybrid: Dallas, TX (Remote)",
-      "remote": true,
-      "salary": "",
-      "description": "Apply at: https://apply.workable.com/j/FE43DE896A JustPark is the premier partner offering both B2B solutions for destinations and B2C services for drivers, giving us the best of both worlds. We simplify the entire parking experience. From venues and councils to private driveways, our platform...",
-      "applyUrl": "https://news.ycombinator.com/item?id=49923163",
-      "source": "HackerNews",
-      "sourceUrl": "https://news.ycombinator.com/item?id=49923163",
-      "postedAt": "2026-10-01T15:40:47+00:00",
-      "tags": [
-        "Go",
-        "Claude Code",
-        "Cursor",
-        "Copilot",
-        "GraphQL"
-      ],
-      "companyIcon": ""
     },
     {
       "id": "anth-5382518008",
